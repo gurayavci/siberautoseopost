@@ -1,0 +1,37 @@
+/**
+ * Admin UI Styles
+ * Author: SiberMimar 'Güray Avcı'
+ */
+.sm-suite .sm-h1{ margin:18px 0 14px; font-weight:700; }
+.sm-suite .sm-grid{ display:grid; gap:16px; }
+.sm-suite .sm-grid.sm-2{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+@media (max-width: 1024px){ .sm-suite .sm-grid.sm-2{ grid-template-columns: 1fr; } }
+
+.sm-suite .sm-card{
+	background:#fff; border:1px solid #dfe3e8; border-radius:12px; padding:16px;
+	box-shadow:0 1px 1px rgba(0,0,0,.03);
+}
+.sm-suite .sm-card h2{ margin-top:0; }
+.sm-suite .sm-kv{ list-style:none; padding:0; margin:0 0 10px; }
+.sm-suite .sm-kv li{ display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px dashed #eee; }
+.sm-suite .sm-kv li span{ color:#666; }
+.sm-suite .sm-kv li b{ color:#111; }
+
+.sm-suite .sm-links .button{ margin-right:6px; margin-bottom:6px; }
+
+.sm-suite .sm-ajax-result{
+	margin-top:10px; padding:10px; border-radius:8px; background:#f7f7f7; border:1px solid #ececec;
+}
+.sm-suite .sm-ajax-result.ok{ background:#f1fff5; border-color:#bde5c8; }
+.sm-suite .sm-ajax-result.err{ background:#fff1f1; border-color:#f1b4b4; }
+
+.sm-suite .is-busy{ position:relative; opacity:.8; }
+.sm-suite .is-busy:after{
+	content:""; position:absolute; right:-26px; top:50%; width:16px; height:16px; margin-top:-8px;
+	border:2px solid #2271b1; border-left-color:transparent; border-radius:50%;
+	animation: smspin 0.8s linear infinite;
+}
+
+@keyframes smspin{ to{ transform: rotate(360deg); } }
+
+.sm-suite .sm-form .form-table th{ width:240px; }
